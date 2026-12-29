@@ -28,8 +28,10 @@ export default function App() {
 
         <figure className="hero__media">
           <img
-            src="/assets/photos/home-hero-garden.jpg"
-            alt="A sunlit pergola with wicker chairs opening into a lush garden at Pemberley."
+            src="/assets/photos/home-hero-winter.webp"
+            alt="A snow-covered sign reading “Closed for the season” hangs from Pemberley’s garden pergola."
+            width={1024}
+            height={1536}
           />
         </figure>
       </section>
