@@ -1,4 +1,5 @@
 export default function App() {
+  const seasonStatus = "Closed for the season";
   const mapsUrl =
     "https://www.google.com/maps/search/?api=1&query=31+Pleasant+Street+Woodstock+VT+05091";
   const mapsEmbedUrl =
@@ -8,7 +9,7 @@ export default function App() {
     <main className="page-shell">
       <section className="hero" id="home-hero">
         <div className="hero__copy">
-          <p className="hero__eyebrow">Woodstock, Vermont</p>
+          <p className="hero__eyebrow">{seasonStatus}</p>
           <img
             className="hero__brand"
             src="/assets/brand/pemberley-lockup-bun-forest.svg"
@@ -78,8 +79,8 @@ export default function App() {
 
       <footer className="footer" id="visit">
         <div className="footer__copy">
-          <p className="footer__eyebrow">Plan Your Visit</p>
-          <h2>Visit Pemberley</h2>
+          <p className="footer__eyebrow">Woodstock, Vermont</p>
+          <h2>Pemberley</h2>
           <p className="footer__deck">
             A calm corner in Woodstock for the home and garden.
           </p>
@@ -126,17 +127,7 @@ export default function App() {
             <p className="footer__label" id="footer-hours">
               Store Hours
             </p>
-            <p className="footer__body">
-              Thursday through Saturday
-              <br />
-              10 am - 5 pm
-            </p>
-            <p className="footer__body">
-              Sunday
-              <br />
-              11 am - 4 pm
-            </p>
-            <p className="footer__note">Or by appointment</p>
+            <p className="footer__body">{seasonStatus}</p>
           </section>
 
           <section className="footer__card" aria-labelledby="footer-contact">
